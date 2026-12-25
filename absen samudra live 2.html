@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio — Nama Anda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">Portofolio<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">☰</button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Halo, saya</p>
+          <h1>Raka Pratama</h1>
+          <p class="lead">
+            Web Developer &amp; UI Designer yang fokus membangun antarmuka cepat,
+            responsif, dan mudah digunakan.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+            <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar-placeholder">RP</div>
+          <p class="hero-role">Frontend &amp; Fullstack Enthusiast</p>
+          <p class="hero-loc">Cimahi, Jawa Barat</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section">
+      <div class="container">
+        <h2>Tentang Saya</h2>
+        <p class="section-desc">
+          Saya berpengalaman mengerjakan landing page, aplikasi web berbasis browser,
+          serta sistem pencatatan digital ringan dengan fokus pada keterbacaan kode
+          dan performa.
+        </p>
+      </div>
+    </section>
+
+    <section id="keahlian" class="section section-alt">
+      <div class="container">
+        <h2>Keahlian</h2>
+        <div class="skills-grid">
+          <div class="skill-card">HTML5 &amp; Semantic Markup</div>
+          <div class="skill-card">CSS3, Flexbox &amp; Grid</div>
+          <div class="skill-card">JavaScript (ES6+)</div>
+          <div class="skill-card">Responsive UI &amp; Accessibility</div>
+          <div class="skill-card">REST API &amp; Web Storage</div>
+          <div class="skill-card">Git &amp; Deployment</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyek" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Proyek Pilihan</h2>
+          <div class="filter-group" id="filterGroup">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="web">Web App</button>
+            <button class="filter-btn" data-filter="ui">UI / Landing</button>
+          </div>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <h2>Kontak</h2>
+          <p class="section-desc">
+            Punya ide proyek atau kolaborasi? Kirim pesan melalui formulir di samping.
+          </p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" placeholder="Nama lengkap" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4" placeholder="Ceritakan kebutuhan Anda..." required></textarea>
+
+          <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">✕</button>
+      <span class="badge" id="modalCategory"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <ul class="modal-stack" id="modalStack"></ul>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Raka Pratama. Seluruh hak cipta dilindungi.</p>
+      <div class="footer-links">
+        <a href="#tentang">Tentang</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
